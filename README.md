@@ -1,20 +1,20 @@
-﻿### Hi, I'm Tolga Gultekin (`tolga571`)
+﻿### Hi, I'm Tolga Osmanli (`tolga571`)
 
-Full-Stack Developer building **React / Next.js / TypeScript / Node.js / Prisma** applications, calm zero-bloat UI systems, and local-first productivity tools.
+Full-Stack Developer building **production n8n reliability tools, deterministic AI coding agent hooks, and zero-bloat developer kits**.
 
-**[Explore All Live Interactive MIT Demos & Pro Toolkits -> tolga571.github.io](https://tolga571.github.io/)** · **[Gumroad Storefront](https://jumpertheme.gumroad.com/)**
+**[Interactive Browser Auditors & Kits -> tolga571.github.io](https://tolga571.github.io/)** · **[Gumroad Storefront](https://jumpertheme.gumroad.com/)** · **[LinkedIn](https://www.linkedin.com/in/tolga-gultekin/)**
 
-#### Featured Open-Source Starters (MIT)
+#### Free Open-Source CLI Auditors & Rules
 
-- **[scopeforge-lite](https://github.com/tolga571/scopeforge-lite)** — Zero-dependency client scope-creep & fixed-quote sanity calculator ([Live Demo](https://tolga571.github.io/scopeforge-lite/)).  
-  *Full offline Studio App (A4 PDF SOW export) + 75-formula Excel Quote Engine + MSA/SOW/Change-Order Playbooks + Obsidian Vault:* [ScopeForge Pro ($1.60 w/ `FIRST10`)](https://jumpertheme.gumroad.com/l/scopeforge-pro/FIRST10)
-- **[quietcraft-ui-lite](https://github.com/tolga571/quietcraft-ui-lite)** — Anti-slop React 19 + Tailwind v4 CSS tokens (`Graphite` light/dark), core components, and drop-in `AGENTS.md` UI rules ([Live Demo](https://tolga571.github.io/quietcraft-ui-lite/)).  
-  *Full 16-block SaaS Kit + Warm Paper / Deep Ink palettes + Standalone HTML + 4 AI rule files:* [QuietCraft UI Pro ($2.00 w/ `FIRST10`)](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST10)
-- **[sololedger-lite](https://github.com/tolga571/sololedger-lite)** — Zero-dependency single-file HTML freelancer hourly rate & tax-buffer calculator ([Live Demo](https://tolga571.github.io/sololedger-lite/)).  
-  *Full offline bilingual EN/TR app (PDF invoices, CSV/JSON export, subscription radar) + 28-formula Excel + Obsidian vault:* [SoloLedger Pro ($1.60 w/ `FIRST10`)](https://jumpertheme.gumroad.com/l/sololedger-pro/FIRST10)
-- **[nextjs-interview-lite](https://github.com/tolga571/nextjs-interview-lite)** — Interactive 8-card Next.js 16 & TypeScript 5 interview study app ([Live Demo](https://tolga571.github.io/nextjs-interview-lite/)).  
-  *Complete 30+ high-value cards PDF & study package:* [Next.js & TypeScript Interview Flashcards ($1 USD)](https://jumpertheme.gumroad.com/l/nextjs-interview-flashcards)
+- **[n8n-workflow-auditor](https://github.com/tolga571/n8n-workflow-auditor)** — Zero-dependency MIT CLI & [live browser auditor](https://tolga571.github.io/n8n-auditor/) that catches silent `continueOnFail` traps, missing `errorWorkflow`, unvalidated LLM `{}` writes, and leaked secrets before deploy.  
+  *Drop-in 4 Sub-Workflows (Error Triage + DLQ, Smart 429/502 Backoff, LLM JSON Repair, Replay Runner) + Auto-Patcher:* **[n8n Production Guardrails Pro ($29)](https://jumpertheme.gumroad.com/l/n8n-production-guardrails)**
+- **[agent-context-audit](https://github.com/tolga571/agent-context-audit)** — Zero-dependency MIT CLI & [live browser token calculator](https://tolga571.github.io/agent-audit/) measuring `CLAUDE.md`, `.cursorrules`, and `.mcp.json` idle token burn per turn.  
+  *Cross-platform Node.js `PreToolUse` fail-closed guards & bounded `Stop` verification (`MAX_RETRIES=2`):* **[AgentGuardrails Pro ($29)](https://jumpertheme.gumroad.com/l/agent-guardrails-pro)**
+- **[anti-slop-ui-rules](https://github.com/tolga571/anti-slop-ui-rules)** — One `AGENTS.md` stopping coding agents from generating purple-gradient emoji-badge UI slop.  
+  *Full 16-block React 19 + Tailwind v4 Kit:* **[QuietCraft UI Pro ($24)](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro)**
 
-#### Storefront & Tools
-- Storefront: [jumpertheme.gumroad.com](https://jumpertheme.gumroad.com/)
-- LinkedIn: [tolga-gultekin](https://www.linkedin.com/in/tolga-gultekin/)
+#### Freelance & Open-Source Starters (MIT)
+
+- **[scopeforge-lite](https://github.com/tolga571/scopeforge-lite)** — Client scope-creep & WBS quote calculator ([Live Demo](https://tolga571.github.io/scopeforge-lite/) · [Pro Bundle](https://jumpertheme.gumroad.com/l/scopeforge-pro))
+- **[sololedger-lite](https://github.com/tolga571/sololedger-lite)** — Single-file freelancer hourly rate & tax-buffer calculator ([Live Demo](https://tolga571.github.io/sololedger-lite/) · [Pro OS](https://jumpertheme.gumroad.com/l/sololedger-pro))
+- **[nextjs-interview-lite](https://github.com/tolga571/nextjs-interview-lite)** — Interactive Next.js 16 & TypeScript 5 study cards ([Live Demo](https://tolga571.github.io/nextjs-interview-lite/))
